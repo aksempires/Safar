@@ -1,0 +1,203 @@
+/* SAFAR — Mobile App Shell + Auto-Sliders + 4-Image Card BG Crossfade */
+:root {
+  --ocean-dark: #003e63;
+  --ocean-primary: #005b8f;
+  --ocean-light: #0d8abc;
+  --ocean-soft: #e8f5fc;
+  --ocean-tint: #f0f8fd;
+  --cta-orange: #f37021;
+  --cta-hover: #dc5f14;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #dbe4ee;
+  color: #1e293b;
+  overflow-x: hidden;
+}
+
+.ocean-hero-bg {
+  background: linear-gradient(165deg, #004e7c 0%, #0068a1 52%, #003a5c 100%);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.ocean-hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 16% 10%, rgba(254, 240, 138, 0.28) 0%, transparent 18%),
+    radial-gradient(circle at 84% 9%, rgba(254, 240, 138, 0.25) 0%, transparent 16%),
+    radial-gradient(circle at 50% 88%, rgba(13, 138, 188, 0.25) 0%, transparent 45%);
+  pointer-events: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.animate-slide-up {
+  animation: slideUp 0.22s ease-out forwards;
+}
+
+/* ===== PERFECT SINGLE-LINE HORIZONTAL AUTO-SLIDER ===== */
+.safar-slider {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+  padding: 2px 2px 6px;
+}
+.safar-slider::-webkit-scrollbar {
+  display: none;
+}
+.safar-slider-track {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 12px;
+  width: max-content;
+}
+
+/* Promo slides fixed crisp width for 480px app shell */
+.promo-slide-card {
+  flex: 0 0 330px;
+  width: 330px;
+}
+@media (max-width: 390px) {
+  .promo-slide-card {
+    flex: 0 0 296px;
+    width: 296px;
+  }
+}
+
+/* Tour package slides */
+.tour-slide-card {
+  flex: 0 0 164px;
+  width: 164px;
+  min-height: 136px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  padding: 12px;
+  box-shadow: 0 6px 16px rgba(0, 35, 68, 0.18);
+  transition: transform 0.18s ease;
+}
+.tour-slide-card:active {
+  transform: scale(0.97);
+}
+
+/* Review slides */
+.review-slide-card {
+  flex: 0 0 242px;
+  width: 242px;
+}
+
+/* ===== 4-IMAGE BACKGROUND AUTO-SLIDER LAYER (TOURS & WEDDING) ===== */
+.bg-slide-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.bg-slide-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.06);
+  transition: opacity 0.9s ease-in-out, transform 3.8s ease-out;
+}
+.bg-slide-img.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+.bg-slide-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(6, 20, 38, 0.42) 0%, rgba(6, 20, 38, 0.72) 55%, rgba(4, 15, 30, 0.92) 100%);
+  pointer-events: none;
+}
+.bg-slide-scrim-wedding {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(100deg, rgba(10, 18, 34, 0.9) 0%, rgba(15, 23, 42, 0.78) 58%, rgba(10, 18, 34, 0.65) 100%);
+  pointer-events: none;
+}
+.bg-slide-dots {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.bg-slide-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.45);
+  transition: width 0.25s ease, background 0.25s ease;
+}
+.bg-slide-dot.is-active {
+  width: 13px;
+  background: #fde047;
+}
+
+/* Editable estimated distance pill */
+.dist-edit-input {
+  width: 52px;
+  background: #ffffff;
+  border: 1px solid #bae6fd;
+  border-radius: 6px;
+  padding: 1px 4px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #005b8f;
+  text-align: center;
+  outline: none;
+}
+.dist-edit-input:focus {
+  border-color: #0d8abc;
+}
+
+/* Prevent date/time inputs from overflowing narrow screens */
+input[type="date"],
+input[type="time"] {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Clean layout safety for fixed bars inside 480px shell */
+#view-results {
+  padding-bottom: 84px;
+}
+#view-checkout {
+  padding-bottom: 185px;
+}
