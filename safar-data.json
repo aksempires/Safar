@@ -1,0 +1,732 @@
+{
+  "updatedAt": 1797923027254,
+  "brand": {
+    "name": "SAFAR",
+    "badge": "6 YEARS",
+    "subtitle": "SAFAR • Car Rentals & Taxi",
+    "logo": "https://aksempires.github.io/Safar-web/assets/safar-logo.png",
+    "heroBadge": "AKS Lifestyle & Services • Govindgarh, Rewa (M.P.)",
+    "heroHeadline": "CELEBRATING 6 YEARS OF SAFAR",
+    "heroSubline": "VINDHYA'S PREMIER INTERCITY, LOCAL & AIRPORT CABS",
+    "rating": "4.9",
+    "happyTrips": "2,500+",
+    "aboutBadge": "About Safar • AKS Empire",
+    "aboutTitle": "Vindhya's Premier Intercity and Local Cab Services",
+    "aboutP1": "Safar – Car Rentals & Taxi (operated by AKS Lifestyle & Services, Ward 09, Govindgarh, Rewa) has been serving travelers across Rewa, Satna, Sidhi, Prayagraj, and Varanasi for over 6 years. From quick local drops to long-distance outstation highways, we deliver clean vehicles, courteous chauffeurs, and transparent billing.",
+    "aboutP2": "Whether you are visiting Maihar Devi, Chitrakoot Dham, Prayagraj Sangam, Kashi Vishwanath (Varanasi), or travelling for business to Jabalpur, Bhopal, Indore, or New Delhi, our chauffeur-driven fleet lets you sit back and enjoy every mile in comfort.",
+    "outstationTitle": "Outstation Cabs",
+    "outstationTagline": "VINDHYA'S PREMIER INTERCITY CABS",
+    "localTitle": "Local Hourly Rentals",
+    "localTagline": "VINDHYA'S PREMIER LOCAL CABS",
+    "airportTitle": "Airport Cabs",
+    "airportTagline": "VINDHYA'S PREMIER AIRPORT CABS",
+    "expertHello": "Say hello to,",
+    "expertTitle": "YOUR TRAVEL EXPERT",
+    "expertSub": "Get expert advice for smarter travel plans!",
+    "expertCta": "Call Expert | 24×7"
+  },
+  "menu": [
+    {
+      "label": "Book Cab",
+      "href": "#booking-hero",
+      "visible": true
+    },
+    {
+      "label": "Tours",
+      "href": "#sec-tours",
+      "visible": true
+    },
+    {
+      "label": "Services",
+      "href": "#sec-services",
+      "visible": true
+    },
+    {
+      "label": "About",
+      "href": "#sec-about",
+      "visible": true
+    },
+    {
+      "label": "Reviews",
+      "href": "#sec-reviews",
+      "visible": true
+    },
+    {
+      "label": "Our Units",
+      "href": "#sec-units",
+      "visible": true
+    }
+  ],
+  "contact": {
+    "whatsapp": "917804872610",
+    "phoneDisplay": "+91 7804872610",
+    "upiId": "Q149182012@ybl",
+    "upiName": "AKS LIFESTYLE & SERVICES",
+    "office": "Govindgarh, Rewa (M.P.)",
+    "driverAllowance": 500,
+    "gstPercent": 5,
+    "prepayDiscount": 220,
+    "extraHourOutstation": 150,
+    "extraHourLocal": 200,
+    "nightAllowance": 300,
+    "footerCopyright": "© 2026 Safar – Car Rentals & Taxi | An AKS Empire Venture"
+  },
+  "fleet": [
+    {
+      "id": "swift",
+      "name": "Swift",
+      "category": "Hatchback",
+      "isPremium": false,
+      "fuel": "CNG / Diesel / Petrol",
+      "seats": 4,
+      "bags": 1,
+      "rtRate": 14,
+      "owRate": 18,
+      "minFare": 599,
+      "carrier": 149,
+      "rating": "4.6",
+      "tag": "Lowest Price",
+      "exact": "or similar",
+      "image": "./swift.jpg"
+    },
+    {
+      "id": "verna",
+      "name": "Hyundai Verna",
+      "category": "Sedan",
+      "isPremium": false,
+      "fuel": "Petrol / Diesel",
+      "seats": 4,
+      "bags": 2,
+      "rtRate": 16,
+      "owRate": 20,
+      "minFare": 699,
+      "carrier": 149,
+      "rating": "4.8",
+      "tag": "Comfort Sedan",
+      "exact": "exact model",
+      "image": "./verna.jpg"
+    },
+    {
+      "id": "ertiga",
+      "name": "Maruti Ertiga",
+      "category": "SUV",
+      "isPremium": false,
+      "fuel": "CNG / Diesel",
+      "seats": 6,
+      "bags": 2,
+      "rtRate": 18,
+      "owRate": 24,
+      "minFare": 899,
+      "carrier": 199,
+      "rating": "4.8",
+      "tag": "Recommended",
+      "exact": "or similar",
+      "image": "./ertiga.jpg"
+    },
+    {
+      "id": "bolero",
+      "name": "Mahindra Bolero",
+      "category": "SUV",
+      "isPremium": false,
+      "fuel": "Diesel",
+      "seats": 7,
+      "bags": 2,
+      "rtRate": 18,
+      "owRate": 26,
+      "minFare": 899,
+      "carrier": 199,
+      "rating": "4.7",
+      "tag": "Popular",
+      "exact": "exact model",
+      "image": "./bolero.png"
+    },
+    {
+      "id": "scorpio_classic",
+      "name": "Scorpio Classic",
+      "category": "SUV",
+      "isPremium": false,
+      "fuel": "Diesel",
+      "seats": 7,
+      "bags": 2,
+      "rtRate": 20,
+      "owRate": 30,
+      "minFare": 999,
+      "carrier": 199,
+      "rating": "4.8",
+      "tag": "Recommended",
+      "exact": "exact model",
+      "image": "./scorpio-classic.webp"
+    },
+    {
+      "id": "scorpio_n",
+      "name": "Scorpio N",
+      "category": "SUV",
+      "isPremium": true,
+      "fuel": "Diesel",
+      "seats": 7,
+      "bags": 3,
+      "rtRate": 22,
+      "owRate": 35,
+      "minFare": 1199,
+      "carrier": 249,
+      "rating": "4.9",
+      "tag": "Premium",
+      "exact": "exact model",
+      "image": "./scorpio-n.jpg"
+    },
+    {
+      "id": "innova",
+      "name": "Innova Crysta (6+1)",
+      "category": "SUV",
+      "isPremium": true,
+      "fuel": "Diesel",
+      "seats": 6,
+      "bags": 3,
+      "rtRate": 25,
+      "owRate": 40,
+      "minFare": 1399,
+      "carrier": 249,
+      "rating": "4.9",
+      "tag": "Recommended",
+      "exact": "exact model",
+      "image": "./innova.jpg"
+    }
+  ],
+  "banners": [
+    {
+      "type": "celebrate",
+      "kicker": "CELEBRATING",
+      "title": "6 YEARS OF SAFAR",
+      "subtitle": "AKS Lifestyle & Services • AKS Empire",
+      "years": "6",
+      "code": "",
+      "btnText": ""
+    },
+    {
+      "type": "offer",
+      "kicker": "OFFERS",
+      "title": "10% OFF",
+      "subtitle": "on all cab bookings* • Code SAFAR10",
+      "code": "SAFAR10",
+      "btnText": "Apply SAFAR10"
+    },
+    {
+      "type": "first",
+      "kicker": "FIRST RIDE OFFER",
+      "title": "FLAT ₹100 OFF",
+      "subtitle": "Instant savings on your first Safar cab booking",
+      "code": "AKS100",
+      "btnText": "CODE: AKS100"
+    },
+    {
+      "type": "trusted",
+      "kicker": "TRUSTED",
+      "title": "Verified Drivers",
+      "subtitle": "Route Experts • On-Time Pickup",
+      "code": "",
+      "btnText": ""
+    }
+  ],
+  "promos": [
+    {
+      "code": "SAFAR10",
+      "type": "percent",
+      "value": 10,
+      "maxDiscount": 500,
+      "minFare": 3000,
+      "label": "10% OFF (max ₹500)"
+    },
+    {
+      "code": "AKS100",
+      "type": "flat",
+      "value": 100,
+      "maxDiscount": 100,
+      "minFare": 1500,
+      "label": "Flat ₹100 OFF"
+    }
+  ],
+  "packages": [
+    {
+      "tag": "Temple",
+      "tagColor": "amber",
+      "title": "Maihar Devi",
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Maihar, Madhya Pradesh",
+      "owKm": 99,
+      "rtKm": 199,
+      "tripMode": "roundtrip",
+      "price": 2999,
+      "bgImages": [
+        "https://aksempires.github.io/Safar-web/images/maihar1.png",
+        "https://aksempires.github.io/Safar-web/images/maihar2.png",
+        "https://aksempires.github.io/Safar-web/images/maihar3.png",
+        "https://aksempires.github.io/Safar-web/images/maihar4.png"
+      ]
+    },
+    {
+      "tag": "DARSHAN",
+      "tagColor": "amber",
+      "title": "Chitrakoot Dham",
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Chitrakoot, Madhya Pradesh",
+      "owKm": 159,
+      "rtKm": 299,
+      "tripMode": "roundtrip",
+      "price": 3999,
+      "bgImages": [
+        "https://aksempires.github.io/Safar-web/images/c1.png",
+        "https://aksempires.github.io/Safar-web/images/c2.png",
+        "https://aksempires.github.io/Safar-web/images/c3.png",
+        "https://aksempires.github.io/Safar-web/images/c4.png"
+      ]
+    },
+    {
+      "tag": "SANGAM",
+      "tagColor": "sky",
+      "title": "Prayagraj Sangam",
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Prayagraj, Uttar Pradesh",
+      "owKm": 149,
+      "rtKm": 349,
+      "tripMode": "roundtrip",
+      "price": 4499,
+      "bgImages": [
+        "https://aksempires.github.io/Safar-web/images/s1.png",
+        "https://aksempires.github.io/Safar-web/images/s2.png",
+        "https://aksempires.github.io/Safar-web/images/s3.png",
+        "https://aksempires.github.io/Safar-web/images/s4.png"
+      ]
+    },
+    {
+      "tag": "KASHI",
+      "tagColor": "orange",
+      "title": "Kashi Vishwanath",
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Varanasi, Uttar Pradesh",
+      "owKm": 249,
+      "rtKm": 499,
+      "tripMode": "roundtrip",
+      "price": 6999,
+      "bgImages": [
+        "https://aksempires.github.io/Safar-web/images/k1.png",
+        "https://aksempires.github.io/Safar-web/images/k2.png",
+        "https://aksempires.github.io/Safar-web/images/k3.png",
+        "https://aksempires.github.io/Safar-web/images/k4.png"
+      ]
+    },
+    {
+      "tag": "RAM MANDIR",
+      "tagColor": "rose",
+      "title": "Ayodhya Dham",
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Ayodhya, Uttar Pradesh",
+      "owKm": 399,
+      "rtKm": 799,
+      "tripMode": "roundtrip",
+      "price": 9999,
+      "bgImages": [
+        "https://aksempires.github.io/Safar-web/images/a1.png",
+        "https://aksempires.github.io/Safar-web/images/a2.png",
+        "https://aksempires.github.io/Safar-web/images/a3.png",
+        "https://aksempires.github.io/Safar-web/images/a4.png"
+      ]
+    }
+  ],
+  "wedding": {
+    "badge": "💍 WEDDING & VIP FLEET",
+    "title": "Scorpio N • Innova Crysta • Verna",
+    "subtitle": "Decorated cars & bulk Baraat bookings in Rewa & Vindhya",
+    "btnText": "Book Event",
+    "waMessage": "*SAFAR – Wedding & VIP Fleet Inquiry*\n_(AKS Lifestyle & Services | AKS Empire)_\n---------------------------\nNamaste! Mujhe Wedding / Event ke liye VIP car (Scorpio N / Innova Crysta / Verna) book karni hai. Kripya rates aur availability batayein.",
+    "bgImages": [
+      "https://aksempires.github.io/Safar-web/assets/scorpio1.png",
+      "https://aksempires.github.io/Safar-web/assets/innova2.png",
+      "https://aksempires.github.io/Safar-web/assets/verna3.png",
+      "https://aksempires.github.io/Safar-web/assets/scorpio4.png"
+    ]
+  },
+  "reviews": [
+    {
+      "name": "Rahul Tiwari",
+      "route": "Rewa → Prayagraj",
+      "stars": 5,
+      "quote": "Clean Scorpio Classic, polite driver, aur bilkul time par pickup mila."
+    },
+    {
+      "name": "Anjali Singh",
+      "route": "Govindgarh → Maihar",
+      "stars": 5,
+      "quote": "Family Darshan trip ke liye Ertiga book ki thi, rates kaafi transparent hain."
+    },
+    {
+      "name": "Vikash Patel",
+      "route": "Varanasi Airport Drop",
+      "stars": 5,
+      "quote": "Subah 4 baje bhi cab time se pehle gate par khadi thi. Best service in Rewa!"
+    },
+    {
+      "name": "Prashant Mishra",
+      "route": "Chitrakoot Dham",
+      "stars": 5,
+      "quote": "Innova Crysta bilkul clean thi aur driver ka behavior bahut achha tha."
+    }
+  ],
+  "units": [
+    {
+      "name": "AKS ENTERPRISES",
+      "link": "https://aksempires.github.io/Solvia/"
+    },
+    {
+      "name": "AKS TECHNOLOGY",
+      "link": "https://aksempires.github.io/Kreon/"
+    },
+    {
+      "name": "AKS FINANCIAL SERVICES",
+      "link": "https://aksempires.github.io/Artham/"
+    },
+    {
+      "name": "AKS HOME CONNECT",
+      "link": "https://aksempires.github.io/Roomzy/"
+    }
+  ],
+  "routes": [
+    {
+      "from": "Govindgarh, Madhya Pradesh",
+      "to": "Rewa, Madhya Pradesh",
+      "ow": 19,
+      "rt": 49
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Satna, Madhya Pradesh",
+      "ow": 59,
+      "rt": 119
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Sidhi, Madhya Pradesh",
+      "ow": 89,
+      "rt": 199
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Maihar, Madhya Pradesh",
+      "ow": 89,
+      "rt": 199
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Chitrakoot, Madhya Pradesh",
+      "ow": 149,
+      "rt": 299
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Prayagraj, Uttar Pradesh",
+      "ow": 149,
+      "rt": 299
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Katni, Madhya Pradesh",
+      "ow": 149,
+      "rt": 299
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Mirzapur, Uttar Pradesh",
+      "ow": 159,
+      "rt": 319
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Shahdol, Madhya Pradesh",
+      "ow": 149,
+      "rt": 299
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Khajuraho, Madhya Pradesh",
+      "ow": 199,
+      "rt": 399
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Singrauli (Waidhan), Madhya Pradesh",
+      "ow": 199,
+      "rt": 399
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Varanasi, Uttar Pradesh",
+      "ow": 229,
+      "rt": 479
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Jabalpur, Madhya Pradesh",
+      "ow": 239,
+      "rt": 499
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Ayodhya, Uttar Pradesh",
+      "ow": 349,
+      "rt": 699
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Kanpur, Uttar Pradesh",
+      "ow": 499,
+      "rt": 999
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Lucknow, Uttar Pradesh",
+      "ow": 349,
+      "rt": 699
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Gwalior, Madhya Pradesh",
+      "ow": 499,
+      "rt": 999
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Raipur, Chhattisgarh",
+      "ow": 499,
+      "rt": 999
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Nagpur, Maharashtra",
+      "ow": 559,
+      "rt": 1100
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Bhopal, Madhya Pradesh",
+      "ow": 559,
+      "rt": 1100
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Ujjain, Madhya Pradesh",
+      "ow": 699,
+      "rt": 1399
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Indore, Madhya Pradesh",
+      "ow": 709,
+      "rt": 1419
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "New Delhi, Delhi",
+      "ow": 799,
+      "rt": 1599
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Kolkata, West Bengal",
+      "ow": 879,
+      "rt": 1759
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Hyderabad, Telangana",
+      "ow": 1009,
+      "rt": 2019
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Ahmedabad, Gujarat",
+      "ow": 1079,
+      "rt": 2159
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Pune, Maharashtra",
+      "ow": 1239,
+      "rt": 2479
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Mumbai, Maharashtra",
+      "ow": 1279,
+      "rt": 2559
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Chennai, Tamil Nadu",
+      "ow": 1559,
+      "rt": 3119
+    },
+    {
+      "from": "Rewa, Madhya Pradesh",
+      "to": "Bengaluru, Karnataka",
+      "ow": 1579,
+      "rt": 3159
+    },
+    {
+      "from": "Prayagraj, Uttar Pradesh",
+      "to": "Varanasi, Uttar Pradesh",
+      "ow": 129,
+      "rt": 259
+    },
+    {
+      "from": "Prayagraj, Uttar Pradesh",
+      "to": "Ayodhya, Uttar Pradesh",
+      "ow": 169,
+      "rt": 339
+    },
+    {
+      "from": "Prayagraj, Uttar Pradesh",
+      "to": "Lucknow, Uttar Pradesh",
+      "ow": 199,
+      "rt": 399
+    },
+    {
+      "from": "Satna, Madhya Pradesh",
+      "to": "Maihar, Madhya Pradesh",
+      "ow": 39,
+      "rt": 79
+    },
+    {
+      "from": "Satna, Madhya Pradesh",
+      "to": "Chitrakoot, Madhya Pradesh",
+      "ow": 79,
+      "rt": 159
+    }
+  ],
+  "localPackages": [
+    {
+      "id": "2hr_20km",
+      "label": "2 hrs | 20 kms",
+      "hours": 2,
+      "kms": 20,
+      "baseAddon": 550
+    },
+    {
+      "id": "4hr_40km",
+      "label": "4 hrs | 40 kms",
+      "hours": 4,
+      "kms": 40,
+      "baseAddon": 950
+    },
+    {
+      "id": "6hr_60km",
+      "label": "6 hrs | 60 kms",
+      "hours": 6,
+      "kms": 60,
+      "baseAddon": 1250
+    },
+    {
+      "id": "8hr_80km",
+      "label": "8 hrs | 80 kms",
+      "hours": 8,
+      "kms": 80,
+      "baseAddon": 1450
+    },
+    {
+      "id": "10hr_100km",
+      "label": "10 hrs | 100 kms",
+      "hours": 10,
+      "kms": 100,
+      "baseAddon": 1650
+    },
+    {
+      "id": "12hr_120km",
+      "label": "12 hrs | 120 kms",
+      "hours": 12,
+      "kms": 120,
+      "baseAddon": 1850
+    }
+  ],
+  "airports": [
+    {
+      "id": "rew",
+      "name": "Rewa Airport (REW)",
+      "defaultDist": 19,
+      "distances": {
+        "rewa": 19,
+        "govindgarh": 29,
+        "satna": 59,
+        "sidhi": 99,
+        "maihar": 99,
+        "chitrakoot": 139,
+        "prayagraj": 149,
+        "katni": 159,
+        "shahdol": 179,
+        "singrauli": 209,
+        "varanasi": 239,
+        "jabalpur": 249
+      }
+    },
+    {
+      "id": "ixd",
+      "name": "Prayagraj Airport (IXD)",
+      "defaultDist": 149,
+      "distances": {
+        "prayagraj": 19,
+        "rewa": 149,
+        "govindgarh": 169,
+        "satna": 189,
+        "maihar": 229,
+        "chitrakoot": 129,
+        "sidhi": 219,
+        "mirzapur": 99,
+        "varanasi": 139,
+        "ayodhya": 179,
+        "lucknow": 209
+      }
+    },
+    {
+      "id": "vns",
+      "name": "Varanasi Airport (VNS)",
+      "defaultDist": 229,
+      "distances": {
+        "varanasi": 29,
+        "mirzapur": 79,
+        "prayagraj": 139,
+        "rewa": 229,
+        "govindgarh": 249,
+        "satna": 279,
+        "sidhi": 229,
+        "singrauli": 239,
+        "ayodhya": 219
+      }
+    },
+    {
+      "id": "jlr",
+      "name": "Jabalpur Airport (JLR)",
+      "defaultDist": 239,
+      "distances": {
+        "jabalpur": 19,
+        "katni": 99,
+        "maihar": 159,
+        "satna": 199,
+        "rewa": 239,
+        "govindgarh": 259,
+        "shahdol": 189,
+        "bhopal": 329
+      }
+    },
+    {
+      "id": "bho",
+      "name": "Bhopal Airport (BHO)",
+      "defaultDist": 519,
+      "distances": {
+        "bhopal": 19,
+        "ujjain": 189,
+        "indore": 199,
+        "jabalpur": 329,
+        "rewa": 519,
+        "govindgarh": 539,
+        "satna": 469
+      }
+    }
+  ]
+}
